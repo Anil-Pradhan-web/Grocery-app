@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+media/
+backend/.env
+
+# Build directories
+frontend/dist/
+dist/
+build/
+
+# OS specific
+.DS_Store
+Thumbs.db
